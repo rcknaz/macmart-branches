@@ -1,0 +1,6 @@
+{
+  "name": "Branch Entry Hub",
+  "description": "An interactive, high-speed portal to instantly enter, organize, and manage business branch details using smart AI extraction, spreadsheet bulk edits, and quick-fill templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
